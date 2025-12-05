@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pari's Crafts — Home</title>
+
+  <style>
+    :root {
+      --deep-red: #940A0A;
+      --soft-pink: #FFC7D8;
+      --pale: #FFE7EE;
+      --salmon: #F6A5A5;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: var(--pale);
+      color: #333;
+    }
+
+    /* ---------------- HEADER ---------------- */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 24px;
+      background: var(--soft-pink);
+      position: relative;
+    }
+
+    .brand {
+      font-size: 30px;
+      color: var(--deep-red);
+      font-weight: 800;
+    }
+
+    nav a {
+      margin: 0 10px;
+      color: var(--deep-red);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .top-right {
+      background: var(--salmon);
+      color: white;
+      padding: 8px 12px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.3s ease;
+    }
+
+    .top-right:hover {
+      transform: scale(1.05);
+    }
+
+    .hero {
+      height: 340px;
+      background-image: url('aura 3.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero-overlay {
+      background: rgba(248, 213, 213, 0.35);
+      position: absolute;
+      inset: 0;
+    }
+
+    .hero-content {
+      position: relative;
+      color: white;
+      text-align: center;
+      padding: 14px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin: 0;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+    }
+
+    .cta {
+      margin-top: 12px;
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .cta button {
+      background: var(--deep-red);
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.25s ease;
+    }
+
+    
+    .cta button:hover {
+      transform: scale(1.08);
+      opacity: 0.9;
+    }
+
+    @media (max-width: 500px) {
+      .cta button {
+        width: 80%;
+        font-size: 16px;
+        padding: 12px 0;
+      }
+    }
+
+    
+    .preview {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 10%;
+    }
+
+    .preview img {
+      width: 300px;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+    }
+
+    .preview .text {
+      max-width: 520px;
+      color: var(--deep-red);
+    }
+
+    .preview .text h2 {
+      margin: 0 0 8px 0;
+      font-size: 26px;
+    }
+
+    .preview .text p {
+      margin: 0 0 12px 0;
+      line-height: 1.5;
+      color: #5a2b2b;
+    }
+
+    .preview .text a {
+      display: inline-block;
+      padding: 10px 16px;
+      background: var(--deep-red);
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.3s ease;
+    }
+
+    .preview .text a:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: var(--soft-pink);
+      margin-top: 28px;
+    }
+
+  
+    @media (max-width: 800px) {
+      .hero {
+        height: 260px;
+      }
+
+      .hero h1 {
+        font-size: 30px;
+      }
+
+      .preview {
+        flex-direction: column;
+        padding: 24px;
+      }
+
+      .preview img {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">Pari’s Crafts ♡</div>
+
+  <nav>
+      <a href="home.html">Home</a>
+      <a href="About Artist.html">About Artist</a>
+      <a href="Shop.html">Shop</a>
+      <a href="Cart.html">Cart</a>
+      <a href="Checkout.html">Checkout</a>
+  </nav>
+
+  <a class="top-right" href="https://instagram.com/" target="_blank">Follow me on Insta</a>
+</header>
+
+<section class="hero" role="img" aria-label="Crafts hero image">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>Handmade crafts just for you</h1>
+    <div class="cta">
+      <button onclick="location.href='About Artist.html'">Learn about the artist</button>
+      
+    </div>
+  </div>
+</section>
+
+<section class="preview">
+  <img src="Keychain.jpg" alt="Featured product preview">
+  <div class="text">
+    <h2>Discover unique, handmade pieces</h2>
+    <p>Each craft is made with care, passion, and creativity. From keychains to bookmarks and fully custom designs, every piece is created to bring joy to your day.</p>
+    <a href="shop.html">Browse the Shop</a>
+  </div>
+</section>
+
+<footer>
+  © <span id="yr"></span> Pari's Crafts
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
+

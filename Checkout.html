@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Pari’s Crafts</title>
+
+  <style>
+    :root {
+      --deep-red: #940A0A;
+      --soft-pink: #FFC7D8;
+      --pale: #FFE7EE;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: var(--pale);
+    }
+
+    header {
+      background: var(--soft-pink);
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 24px;
+      color: var(--deep-red);
+      font-weight: bold;
+    }
+
+    nav a {
+      margin: 0 10px;
+      color: var(--deep-red);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    h1 {
+      text-align: center;
+      color: var(--deep-red);
+      margin-top: 25px;
+      font-size: 34px;
+    }
+
+    .checkout-box {
+      width: 90%;
+      max-width: 450px;
+      margin: 25px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    }
+
+    label {
+      font-weight: bold;
+      color: var(--deep-red);
+      display: block;
+      margin-top: 12px;
+    }
+
+    input {
+      width: 95%;
+      padding: 8px;
+      margin: 6px 0 12px;
+      border-radius: 6px;
+      border: 1px solid #f8c5d3;
+      font-family: Georgia, serif;
+    }
+
+    button {
+      background: var(--deep-red);
+      color: white;
+      padding: 10px;
+      border: none;
+      width: 100%;
+      border-radius: 8px;
+      font-size: 17px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: var(--soft-pink);
+      text-align: center;
+      padding: 15px;
+      margin-top: 25px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">Pari’s Crafts ♡</div>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="About Artist.html">About Artist</a>
+    <a href="Shop.html">Shop</a>
+    <a href="Cart.html">Cart</a>
+    <a href="Checkout.html"><b>Checkout</b></a>
+  </nav>
+</header>
+
+<h1>Checkout</h1>
+
+<div class="checkout-box">
+
+  <h2 style="color: var(--deep-red); text-align:center;">M-Pesa Payment</h2>
+
+  <p><strong>Pay To This Number:</strong> <span style="color: var(--deep-red);">0712 345 678</span></p>
+
+  <label>Your M-Pesa Name:</label>
+  <input id="mpesa-name" type="text" placeholder="Enter your M-Pesa name" required>
+
+  <label>Your Phone Number:</label>
+  <input id="mpesa-phone" type="text" placeholder="07XX XXX XXX" required>
+
+  <br><br>
+
+  <h2 style="color: var(--deep-red); text-align:center;">Card Payment</h2>
+
+  <label>Card Number:</label>
+  <input id="card-number" type="text" placeholder="XXXX-XXXX-XXXX" required>
+
+  <label>Name on Card:</label>
+  <input id="card-name" type="text" placeholder="Full name" required>
+
+  <label>Expiry Date:</label>
+  <input id="card-expiry" type="text" placeholder="M/D/Y" required>
+
+  <label>CVV:</label>
+  <input id="card-cvv" type="text" placeholder="123" required>
+
+  <br><br>
+
+  <button onclick="confirmPurchase()">Confirm Purchase</button>
+<input type="Confirm Purchase"
+
+
+</body>
+</html>
+

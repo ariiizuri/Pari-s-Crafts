@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Artist - Pari’s Crafts</title>
+
+  <style>
+    :root {
+      --deep-red: #940A0A;
+      --soft-pink: #FFC7D8;
+      --pale: #FFE7EE;
+      --salmon: #F6A5A5;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: var(--pale);
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background: var(--soft-pink);
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 26px;
+      color: var(--deep-red);
+      font-weight: bold;
+    }
+
+    nav a {
+      margin: 0 10px;
+      color: var(--deep-red);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+   
+    h1 {
+      text-align: center;
+      color: var(--deep-red);
+      font-size: 34px;
+      margin-top: 30px;
+    }
+
+  
+    .about-section {
+      width: 90%;
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      display: flex;
+      gap: 25px;
+      box-shadow: 0 5px 15px rgba(150, 60, 60, 0.12);
+    }
+
+    .about-section img {
+      width: 45%;
+      height: auto;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    .about-text {
+      width: 55%;
+    }
+
+    .about-text h2 {
+      color: var(--deep-red);
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+
+    .about-text p {
+      line-height: 1.5;
+      font-size: 17px;
+      margin-bottom: 15px;
+    }
+
+    .insta {
+      font-weight: bold;
+      color: var(--deep-red);
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      background: var(--soft-ppink);
+      padding: 15px;
+      margin-top: 25px;
+    }
+
+    @media (max-width: 750px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about-section img {
+        width: 100%;
+      }
+
+      .about-text {
+        width: 100%;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">Pari’s Crafts ♡</div>
+
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="About Artist.html"><b>About Artist</b></a>
+      <a href="Shop.html">Shop</a>
+      <a href="Cart.html">Cart</a>
+      <a href="Checkout.html">Checkout</a>
+    </nav>
+  </header>
+
+  <h1>About the Artist</h1>
+
+  <div class="about-section">
+    
+    <img src="Ms pari.jpeg" alt="Artist Photo">
+
+    
+    <div class="about-text">
+      <h2>Hello, I'm Pari!</h2>
+
+      <p>
+        I create handmade crafts with love and creativity.  
+        Every piece is made carefully to bring beauty, joy,  
+        and uniqueness into your everyday life.
+      </p>
+
+      <p>
+        From keychains to bookmarks and custom designs,  
+        I enjoy turning simple materials into something  
+        meaningful and personalized for you.
+      </p>
+
+      <p class="insta">📸 Instagram: @paris_crafts</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Pari’s Crafts</p>
+  </footer>
+
+</body>
+</html>
